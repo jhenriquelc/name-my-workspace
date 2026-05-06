@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.name-my-workspace" path="/org/gnome/shell/extensions/name-my-workspace/">
+    <key name="default-workspace-name" type="s">
+      <default>""</default>
+      <summary>Default workspace name</summary>
+      <description>The default name for new workspaces. Leave empty to use the default name provided by the extension.</description>
+    </key>
+  </schema>
+</schemalist>
+

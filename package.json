@@ -1,0 +1,28 @@
+{
+  "name": "name-my-workspace",
+  "version": "0.0.0",
+  "description": "A TypeScript GNOME Extension",
+  "type": "module",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jhenriquelc/name-my-workspace.git"
+  },
+  "author": "João Henrique Linhares Corrêa <jhenriquelc@gmail.com>",
+  "license": "LGPL-3.0-or-later",
+  "bugs": {
+    "url": "https://github.com/jhenriquelc/name-my-workspace/issues"
+  },
+  "homepage": "https://github.com/jhenriquelc/name-my-workspace#readme",
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@girs/gjs": "^4.0.0-rc.9",
+    "@girs/gnome-shell": "^50.0.0"
+  }
+}
