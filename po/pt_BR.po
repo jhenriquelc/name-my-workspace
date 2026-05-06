@@ -1,0 +1,48 @@
+# i18n pot for Name my Workspace.
+# Copyright (C) 2026 João H. L. Corrêa
+# This file is distributed under the same license as the Name my Workspace extension.
+# João H. L. Corrêa <jhenriquelc@gmail.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: 0.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-06 07:43-0300\n"
+"PO-Revision-Date: 2026-05-06 09:14-0300\n"
+"Last-Translator: João H. L. Corrêa <jhenriquelc@gmail.com>\n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+
+#: src/prefs.ts:23
+msgid "General"
+msgstr "Geral"
+
+#: src/prefs.ts:28
+msgid "Defaults"
+msgstr "Padrões"
+
+#: src/prefs.ts:29
+msgid "Configure default values for the extension"
+msgstr "Configure valores padrão para a extensão"
+
+#: src/prefs.ts:34
+msgid "Default Workspace Name"
+msgstr "Nome padrão de espaço de trabalho"
+
+#: src/WorkspaceNameEditor.ts:46
+msgid "Rename current workspace"
+msgstr "Renomear espaço de trabalho atual"
+
+#: src/WorkspaceNameIndicator.ts:28
+msgid "Workspace Name Indicator"
+msgstr "Indicador de Nome de Espaço de Trabalho"
+
+#: src/WorkspaceNameManager.ts:43
+msgid "Workspace"
+msgstr "Espaço de Trabalho"

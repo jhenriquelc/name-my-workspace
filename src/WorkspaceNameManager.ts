@@ -40,7 +40,7 @@ export class WorkspaceNamesManager {
   private _sync(): void {
     const count = this._manager.n_workspaces;
 
-    const defaultWorkspaceName = this._getDefaultWorkspaceName() || _("Workspace");
+    const defaultWorkspaceName = this._getDefaultWorkspaceName();
 
     for (let i = 0; i < count; i++) {
       const workspace = this._manager.get_workspace_by_index(i)!;

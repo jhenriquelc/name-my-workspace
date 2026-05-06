@@ -1,8 +1,9 @@
 {
   "name": "Name my Workspace",
   "description": "Shows a name for each workspace on the top bar",
-  "uuid": "namemyworkspace@jhenriquelc.github.io",
+  "uuid": "name-my-workspace@jhenriquelc.github.io",
   "settings-schema": "org.gnome.shell.extensions.name-my-workspace",
   "url": "https://github.com/jhenriquelc/name-my-workspace",
+  "gettext-domain": "name-my-workspace@jhenriquelc.github.io",
   "shell-version": ["50"]
 }

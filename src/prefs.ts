@@ -11,6 +11,11 @@ import {
 export default class GnomeRectanglePreferences extends ExtensionPreferences {
   _settings?: Gio.Settings;
 
+  constructor(metadata: any) {
+    super(metadata);
+    this.initTranslations(metadata.uuid);
+  }
+
   fillPreferencesWindow(window: Adw.PreferencesWindow): Promise<void> {
     this._settings = this.getSettings();
 

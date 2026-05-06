@@ -7,7 +7,7 @@ import * as popupMenu from "resource:///org/gnome/shell/ui/popupMenu.js";
 import { WorkspaceNameEditor } from "./WorkspaceNameEditor.js";
 import { WorkspaceNamesManager } from "./WorkspaceNameManager.js";
 
-let getDefaultWorkspaceName = () => "Workspace";
+let getDefaultWorkspaceName = () => "";
 
 export function setDefaultWorkspaceNameGetter(getter: () => string): void {
   getDefaultWorkspaceName = getter;
